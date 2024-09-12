@@ -19,10 +19,10 @@ Now, you should see this:
 
 Because you have access to your client id and client secret, it's time to move to the next step.
 
-Look for the "[INSERT_CLIENT_ID_HERE]" in the link below:
-http://www.strava.com/oauth/authorize?client_id=[INSERT_CLIENT_ID_HERE]&response_type=code&redirect_uri=http://localhost/exchange_token&approval_prompt=force&scope=activity:read_all
+Look for the "INSERT_CLIENT_ID_HERE" in the link below:
+http://www.strava.com/oauth/authorize?client_id=INSERT_CLIENT_ID_HERE&response_type=code&redirect_uri=http://localhost/exchange_token&approval_prompt=force&scope=activity:read_all
 
-Modify the link so that your client id is there instead
+Modify the link so that your actual client id is there instead
 
 For example, using a fake client id, it should look like this for me:
 http://www.strava.com/oauth/authorize?client_id=12345&response_type=code&redirect_uri=http://localhost/exchange_token&approval_prompt=force&scope=activity:read_all
